@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Charging Ahead, But for Whom?</title>
+    <meta name="description"
+        content="An interactive data story on access to public electric vehicle charging across Massachusetts.">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">⚡ CHARGING AHEAD</a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#explore">Expansion</a>
+            <a href="#geography">Geography</a>
+            <a href="#disparity">Disparity</a>
+            <a href="#divide">Divide</a>
+            <a href="#inequality">Inequality</a>
+            <a href="#findings">Findings</a>
+            <a href="#sources">Sources</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-map" aria-hidden="true">
+            <svg id="hero-map-svg"></svg>
+        </div>
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                MASSACHUSETTS · AN INTERACTIVE DATA STORY
+            </span>
+
+            <h1>
+                Charging ahead,<br>
+                <span>but for whom?</span>
+            </h1>
+
+            <p class="hero-description">
+                Mapping access to public electric vehicle
+                charging across Massachusetts.
+            </p>
+
+            <a href="#about" class="primary-button">
+                Explore the story ↓
+            </a>
+
+        </div>
+
+        <div class="hero-footer">
+            <span>DS4200 — INFORMATION VISUALIZATION</span>
+            <span>NORTHEASTERN UNIVERSITY · 2026</span>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section id="about" class="section introduction">
+
+            <span class="eyebrow">01 / THE BIG PICTURE</span>
+
+            <h2 class="intro-heading">
+                The future is electric.<br>
+                <span>But is it accessible?</span>
+            </h2>
+
+            <div class="intro-text">
+
+                <p>
+                    Massachusetts is expanding its electric vehicle
+                    charging infrastructure. But a growing network
+                    does not necessarily mean an equally accessible one.
+                    Where chargers are located, how fast they charge,
+                    and who can access them all shape the transition
+                    to electric mobility.
+                </p>
+
+                <p>
+                    For residents who cannot charge at home, including
+                    many renters and residents of multifamily housing,
+                    public charging infrastructure becomes especially
+                    important. Our project explores how charging access
+                    varies across Massachusetts and whether its
+                    distribution reflects the needs of its communities.
+                </p>
+
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat">
+                    <span class="stat-number">11,860</span>
+                    <p>Public charging ports</p>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-number">83%</span>
+                    <p>Level 2 charging</p>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-number">17%</span>
+                    <p>DC fast charging</p>
+                </div>
+
+            </div>
+
+            <p class="data-note">
+                Data through October 12, 2026.
+                Level 2 and DC fast charging ports only.
+            </p>
+
+            <div class="research-question">
+
+                <span class="eyebrow">OUR CENTRAL QUESTION</span>
+
+                <h3>
+                    As Massachusetts charges ahead,
+                    who gets left behind?
+                </h3>
+
+                <p>
+                    Through five visualizations, we explore the growth,
+                    geographic distribution, socioeconomic disparities,
+                    and inequality of public EV charging infrastructure.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="explore" class="section visualization-section">
+
+            <span class="eyebrow">02 / THE EXPANSION</span>
+
+            <h2 class="intro-heading">
+                More chargers.<br>
+                <span>Faster charging.</span>
+            </h2>
+
+            <p class="section-description">
+                Massachusetts' charging network has expanded
+                substantially over the past decade. But the number
+                of charging ports only tells part of the story.
+                The types of chargers being installed also shape
+                how residents experience electric mobility.
+            </p>
+
+            <div class="chart-container">
+
+                <div class="chart-toolbar">
+                    <span>FIGURE 01</span>
+                    <span>INTERACTIVE VISUALIZATION</span>
+                </div>
+
+                <div class="frame-wrap">
+                    <iframe src="visualizations/visualization1.html"
+                        title="Growth of EV charging infrastructure in Massachusetts" class="visualization-frame"
+                        loading="lazy" style="height: 780px;">
+                    </iframe>
+                </div>
+
+                <p class="chart-instruction">
+                    Hover over the visualization to explore
+                    charging counts, shares, and annual growth rates.
+                </p>
+
+            </div>
+
+            <div class="key-takeaway">
+
+                <div class="takeaway-stat">
+                    11% → 17%
+                </div>
+
+                <div>
+                    <span class="eyebrow">KEY TAKEAWAY</span>
+
+                    <p>
+                        Between 2023 and 2026, DC fast charging
+                        increased from approximately 11% to 17%
+                        of Level 2 and DC fast charging ports.
+                        Faster charging is becoming a larger part
+                        of the state's charging infrastructure.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="section-transition">
+                But expanding infrastructure raises another question:
+                where are these chargers actually located?
+            </p>
+
+        </section>
+
+
+    <!-- ========================================
+         VISUALIZATION 2 — GEOGRAPHIC DISTRIBUTION
+    ========================================= -->
+
+    <section id="geography" class="section visualization-section">
+
+        <span class="eyebrow">03 / THE GEOGRAPHY</span>
+
+        <h2 class="intro-heading">
+            Charging ahead.<br>
+            <span>But where?</span>
+        </h2>
+
+        <p class="section-description">
+            Public charging infrastructure is not distributed evenly
+            across Massachusetts. Exploring the geographic distribution
+            of charging stations helps us understand where infrastructure
+            is concentrated and where gaps in access may exist.
+        </p>
+
+        <div class="chart-container">
+
+            <div class="chart-toolbar">
+                <span>FIGURE 02</span>
+                <span>INTERACTIVE VISUALIZATION</span>
+            </div>
+
+            <div class="frame-wrap">
+                    <iframe
+                    src="visualizations/visualization2.html"
+                    title="Geographic distribution of EV charging stations"
+                    class="visualization-frame"
+                    loading="lazy"
+                    style="height: 750px;">
+                </iframe>
+                </div>
+
+            <p class="chart-instruction">
+                Interact with the map to explore the distribution
+                of public charging infrastructure across Massachusetts.
+            </p>
+
+        </div>
+
+        <p class="section-transition">
+            Geography tells us where chargers are located.
+            But what can socioeconomic data tell us about
+            the communities they serve?
+        </p>
+
+    </section>
+
+
+    <!-- ========================================
+         VISUALIZATION 3 — SOCIOECONOMIC DISPARITY
+    ========================================= -->
+
+    <section id="disparity" class="section visualization-section">
+
+        <span class="eyebrow">04 / THE DISPARITY</span>
+
+        <h2 class="intro-heading">
+            Different communities.<br>
+            <span>Different access.</span>
+        </h2>
+
+        <p class="section-description">
+            Access to public charging infrastructure can vary
+            across communities. By comparing median household
+            income with charging ports per 1,000 residents,
+            we can explore the relationship between economic
+            conditions and charging accessibility.
+        </p>
+
+        <div class="chart-container">
+
+            <div class="chart-toolbar">
+                <span>FIGURE 03</span>
+                <span>INTERACTIVE VISUALIZATION</span>
+            </div>
+
+            <div class="frame-wrap">
+                    <iframe
+                    src="visualizations/visualization3.html"
+                    title="Household income and public EV charging access"
+                    class="visualization-frame"
+                    loading="lazy"
+                    style="height: 650px;">
+                </iframe>
+                </div>
+
+            <p class="chart-instruction">
+                Explore household income and charging accessibility
+                across Massachusetts ZIP code areas.
+            </p>
+
+        </div>
+
+        <p class="section-transition">
+            Beyond individual communities, how does charging
+            accessibility compare across income groups and regions?
+        </p>
+
+    </section>
+
+
+    <!-- ========================================
+         VISUALIZATION 4 — INCOME AND REGION
+    ========================================= -->
+
+    <section id="divide" class="section visualization-section">
+
+        <span class="eyebrow">05 / THE DIVIDE</span>
+
+        <h2 class="intro-heading">
+            Who has access?<br>
+            <span>Who gets left behind?</span>
+        </h2>
+
+        <p class="section-description">
+            Comparing charging accessibility across income
+            quartiles and geographic regions allows us to
+            examine broader patterns in the distribution
+            of public EV charging infrastructure.
+        </p>
+
+        <div class="chart-container">
+
+            <div class="chart-toolbar">
+                <span>FIGURE 04</span>
+                <span>INTERACTIVE VISUALIZATION</span>
+            </div>
+
+            <div class="frame-wrap">
+                    <iframe
+                    src="visualizations/visualization4.html"
+                    title="Charging accessibility by income and region"
+                    class="visualization-frame"
+                    loading="lazy"
+                    style="height: 600px;">
+                </iframe>
+                </div>
+
+            <p class="chart-instruction">
+                Use the dropdown menu to compare charging access
+                by income quartile or Massachusetts region.
+            </p>
+
+        </div>
+
+        <p class="section-transition">
+            These comparisons reveal differences in accessibility.
+            But how unequal is the overall distribution of
+            charging infrastructure?
+        </p>
+
+    </section>
+
+
+    <!-- ========================================
+         VISUALIZATION 5 — CHARGING INEQUALITY
+    ========================================= -->
+
+    <section id="inequality" class="section visualization-section">
+
+        <span class="eyebrow">06 / THE INEQUALITY</span>
+
+        <h2 class="intro-heading">
+            A growing network.<br>
+            <span>An unequal distribution.</span>
+        </h2>
+
+        <p class="section-description">
+            Using Lorenz curves and Gini coefficients, we examine
+            how public charging infrastructure is distributed
+            relative to the residential population. Comparing
+            charging types helps us understand whether faster
+            charging infrastructure is more geographically
+            concentrated.
+        </p>
+
+        <div class="chart-container">
+
+            <div class="chart-toolbar">
+                <span>FIGURE 05</span>
+                <span>CHARGING INEQUALITY</span>
+            </div>
+
+            <div class="frame-wrap">
+                    <iframe
+                    src="visualizations/visualization5.html"
+                    title="Lorenz curves of public EV charging distribution"
+                    class="visualization-frame"
+                    loading="lazy"
+                    style="height: 650px;">
+                </iframe>
+                </div>
+
+            <p class="chart-instruction">
+                Compare each charging category with the diagonal
+                line representing perfect equality. Curves farther
+                from this line indicate greater inequality.
+            </p>
+
+        </div>
+
+        <div class="key-takeaway">
+
+            <div class="takeaway-stat">
+                0.700
+            </div>
+
+            <div>
+                <span class="eyebrow">KEY TAKEAWAY</span>
+
+                <p>
+                    DC fast charging has a Gini coefficient of
+                    0.700, compared with 0.581 for Level 2 charging
+                    and 0.532 for all ports. This indicates that
+                    DC fast charging is more geographically
+                    concentrated relative to the residential
+                    population.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="section-transition">
+            Massachusetts is charging ahead. But building more
+            infrastructure is only part of creating a more
+            accessible electric future.
+        </p>
+
+    </section>
+
+        <section id="findings" class="section visualization-section">
+
+            <span class="eyebrow">07 / THE TAKEAWAYS</span>
+
+            <h2 class="intro-heading">
+                Key findings.<br>
+                <span>What comes next.</span>
+            </h2>
+
+            <div class="findings-grid">
+                <div class="finding">
+                    <span class="finding-number">01</span>
+                    <p>Faster charging is growing. DC fast charging rose from
+                        roughly 11% to 17% of Level 2 and DC fast ports
+                        between 2023 and 2026.</p>
+                </div>
+                <div class="finding">
+                    <span class="finding-number">02</span>
+                    <p>Public charging is not evenly distributed across
+                        Massachusetts, and access varies by community
+                        income and region.</p>
+                </div>
+                <div class="finding">
+                    <span class="finding-number">03</span>
+                    <p>DC fast charging is the most concentrated type
+                        (Gini 0.700), compared with 0.581 for Level 2
+                        and 0.532 for all ports.</p>
+                </div>
+            </div>
+
+            <p class="section-transition">
+                Building more infrastructure is only part of creating
+                a more accessible electric future. Where it is built
+                matters just as much.
+            </p>
+
+        </section>
+
+        <section id="sources" class="section visualization-section">
+
+            <span class="eyebrow">08 / SOURCES</span>
+
+            <h2 class="intro-heading">Data &amp; methods.</h2>
+
+            <div class="intro-text">
+                <p>
+                    Charging station locations and port counts come from the
+                    Alternative Fuels Data Center station dataset. We kept
+                    public, operational stations in Massachusetts with at
+                    least one Level 2 or DC fast charging port. Data runs
+                    through October 12, 2026.
+                </p>
+                <p>
+                    Inequality is measured with Lorenz curves and Gini
+                    coefficients relative to residential population.
+                    Visualizations were built with D3 and Vega-Lite.
+                </p>
+            </div>
+
+            <!-- TODO: add citations for the income and population data used in Figures 3-5 -->
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <p class="footer-title">Charging Ahead, But for Whom?</p>
+                <p>A Northeastern University DS4200 project.</p>
+            </div>
+            <p class="footer-authors">
+                Nadim-Marc El Achkar<br>
+                Malk Abou Hadiba<br>
+                Humberto Melo Solano
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
