@@ -129,6 +129,45 @@
                 Level 2 and DC fast charging ports only.
             </p>
 
+            <div class="method-box explainer">
+                <span class="eyebrow">LEVEL 2 VS. DC FAST</span>
+                <p>
+                    <strong>Level 2</strong> chargers use 240-volt power, like a
+                    clothes dryer, and take several hours to fill a battery, so
+                    they fit places where cars stay parked for a while, such as
+                    workplaces, garages and shopping centers.
+                    <strong>DC fast</strong> chargers deliver much more power and
+                    can charge most cars to about 80% in roughly 20 to 60
+                    minutes. That matters for road trips and for drivers who
+                    can't charge at home.
+                    (<a href="https://afdc.energy.gov/fuels/electricity-stations"
+                    target="_blank" rel="noopener">More from the U.S. Department
+                    of Energy</a>)
+                </p>
+            </div>
+
+            <div class="method-box explainer">
+                <span class="eyebrow">THE DATA</span>
+                <p>
+                    Charging stations come from the U.S. Department of Energy's
+                    <a href="https://afdc.energy.gov/data_download"
+                    target="_blank" rel="noopener">Alternative Fuels Data Center
+                    (AFDC)</a> station file for Massachusetts, downloaded
+                    October 12, 2026. It lists public, open stations only. After
+                    cleaning, we use <strong>4,613 station records</strong> at
+                    <strong>2,464 addresses</strong>, with
+                    <strong>11,860 charging ports</strong> (9,867 Level 2 and
+                    1,993 DC fast).
+                </p>
+                <p>
+                    We leave out Level 1 chargers. Level 1 is a standard
+                    household outlet, so it works like home charging rather
+                    than the public charging this project is about, and the
+                    file has only 6 Level 1 ports at 5 records. We removed the
+                    2 records that offered only Level 1.
+                </p>
+            </div>
+
             <div class="research-question">
 
                 <span class="eyebrow">OUR CENTRAL QUESTION</span>
@@ -140,8 +179,8 @@
 
                 <p>
                     Through five visualizations, we explore the growth,
-                    geographic distribution, socioeconomic disparities,
-                    and inequality of public EV charging infrastructure.
+                    geographic distribution, the roles of income and
+                    region, and inequality of public EV charging infrastructure.
                 </p>
 
             </div>
@@ -175,18 +214,31 @@
                 </div>
 
                 <div class="frame-wrap">
-                    <iframe src="visualizations/visualization1.html"
+                    <iframe src="../visualization1.html"
                         title="Growth of EV charging infrastructure in Massachusetts" class="visualization-frame"
-                        loading="lazy" style="height: 780px;">
+                        loading="lazy" style="height: 840px;">
                     </iframe>
                 </div>
 
                 <p class="chart-instruction">
-                    Hover over the visualization to explore
-                    charging counts, shares, and annual growth rates.
+                    Three stacked charts, all by the year stations opened:
+                    (1) cumulative public ports by charger level, (2) DC fast
+                    as a share of all ports, and (3) growth compared with the
+                    year before. Hover for exact counts, shares and growth
+                    rates.
                 </p>
 
             </div>
+
+            <p class="chart-interpretation">
+                <strong>Why the DC fast share dipped:</strong> Level 2 grew
+                very quickly around 2020. Counting stations open today by the
+                year they opened, Level 2 ports rose from 542 in 2019 to 1,179
+                in 2020 and 3,050 in 2021. DC fast kept growing, but Level 2
+                grew faster, so the DC fast share fell from 30% in 2018 to 11%
+                in 2023. It has since recovered to 17% as DC fast growth sped
+                up.
+            </p>
 
             <div class="key-takeaway">
 
@@ -245,7 +297,7 @@
 
             <div class="frame-wrap">
                     <iframe
-                    src="visualizations/visualization2.html"
+                    src="../visualization2.html"
                     title="Geographic distribution of EV charging stations"
                     class="visualization-frame"
                     loading="lazy"
@@ -254,9 +306,39 @@
                 </div>
 
             <p class="chart-instruction">
-                Interact with the map to explore the distribution
-                of public charging infrastructure across Massachusetts.
+                Each dot is one charging address, placed by location, sized
+                by its number of ports and colored by its fastest charger
+                (blue = Level 2, gold = DC fast). Use the slider to show
+                stations opened through a given year, the dropdown to zoom to
+                Greater Boston, and the legend to filter by charger level.
+                Hover a dot for station details.
             </p>
+
+        </div>
+
+        <div class="key-takeaway">
+
+            <div class="takeaway-stat">
+                62% <span class="takeaway-compare">of ports vs. 53% of residents</span>
+            </div>
+
+            <div>
+                <span class="eyebrow">KEY TAKEAWAY</span>
+
+                <p>
+                    62% of public charging ports are within 25 miles of
+                    downtown Boston, where 53% of Massachusetts residents
+                    live. Charging leans toward the Boston area, but only
+                    somewhat more than the population does. DC fast ports
+                    are spread more widely: 44% of them are within that
+                    radius.
+                </p>
+                <p>
+                    The four western counties (Berkshire, Franklin, Hampshire
+                    and Hampden) hold about 11% of all ports, close to their
+                    12% share of residents.
+                </p>
+            </div>
 
         </div>
 
@@ -299,7 +381,7 @@
 
             <div class="frame-wrap">
                     <iframe
-                    src="visualizations/visualization3.html"
+                    src="../visualization3.html"
                     title="Household income and public EV charging access"
                     class="visualization-frame"
                     loading="lazy"
@@ -308,23 +390,60 @@
                 </div>
 
             <p class="chart-instruction">
-                Use the charger-type dropdown to switch between all ports,
-                Level 2 and DC fast. Drag a box on the scatter plot to
-                highlight those ZIP areas on the map.
+                The map shades each ZIP area by charging ports per 1,000
+                residents. In the scatter plot, each point is one ZIP area:
+                median household income (x-axis) against ports per 1,000
+                residents (y-axis), with a fitted trend line. Use the
+                charger-type dropdown to switch between all ports, Level 2
+                and DC fast. Drag a box across the scatter plot to highlight
+                those ZIP areas on the map.
+            </p>
+            <p class="chart-instruction">
+                <strong>Note on zeros:</strong> 124 of the 481 ZIP areas in the
+                scatter plot (26%) have no public Level 2 or DC fast ports, so
+                they sit along the bottom at 0. With the dropdown set to DC
+                fast, most ZIP areas are at 0, because 61% have no DC fast
+                ports. Six ZIP areas above 12 ports per 1,000 are cut off so
+                the main pattern stays visible.
             </p>
 
         </div>
 
+        <div class="key-takeaway">
+
+            <div class="takeaway-stat">
+                0.15 <span class="takeaway-compare">income vs. access correlation</span>
+            </div>
+
+            <div>
+                <span class="eyebrow">KEY TAKEAWAY</span>
+
+                <p>
+                    Across 481 ZIP areas, the rank correlation between
+                    median household income and charging ports per 1,000
+                    residents is only 0.15. Higher-income areas have
+                    slightly more public charging, but the relationship is
+                    weak. For DC fast charging alone it is 0.03, which is
+                    no relationship at all.
+                </p>
+                <p>
+                    Income explains little of who has access. Region
+                    explains more, as Figure 04 shows.
+                </p>
+            </div>
+
+        </div>
+
         <p class="section-transition">
-            Beyond individual communities, how does charging
-            accessibility compare across income groups and regions?
+            If income is not the main divide, how does charging
+            access compare across regions?
         </p>
 
     </section>
 
 
     <!-- ========================================
-         VISUALIZATION 4 — INCOME AND REGION
+         VISUALIZATION 4 — REGION AND CHARGER TYPE
     ========================================= -->
 
     <section id="divide" class="section visualization-section">
@@ -337,10 +456,9 @@
         </h2>
 
         <p class="section-description">
-            Comparing charging accessibility across income
-            quartiles and geographic regions allows us to
-            examine broader patterns in the distribution
-            of public EV charging infrastructure.
+            Comparing Level 2 and DC fast charging across four
+            Massachusetts regions shows where the clearest gaps
+            in public charging access are.
         </p>
 
         <div class="chart-container">
@@ -352,8 +470,8 @@
 
             <div class="frame-wrap">
                     <iframe
-                    src="visualizations/visualization4.html"
-                    title="Charging accessibility by income and region"
+                    src="../visualization4.html"
+                    title="Charging accessibility by region and charger type"
                     class="visualization-frame"
                     loading="lazy"
                     style="height: 650px;">
@@ -361,10 +479,40 @@
                 </div>
 
             <p class="chart-instruction">
-                Click a charger type in the legend to focus on it. Chart A
-                shows the share of ZIP areas with no charger; Chart B shows
-                ports per 1,000 residents where chargers exist.
+                Both charts group ZIP areas by region, west to east, with
+                Level 2 (blue) and DC fast (gold) side by side. Chart A: the
+                percentage of ZIP areas with no charger of each type. Chart
+                B: ports per 1,000 residents (log scale) for ZIP areas that
+                have at least one charger. Click a charger type in the legend
+                to focus on it.
             </p>
+
+        </div>
+
+        <div class="key-takeaway">
+
+            <div class="takeaway-stat">
+                11% vs. 50% <span class="takeaway-compare">of ZIP areas with no Level 2 charger</span>
+            </div>
+
+            <div>
+                <span class="eyebrow">KEY TAKEAWAY</span>
+
+                <p>
+                    Only 11% of Greater Boston ZIP areas have no Level 2
+                    charger, compared with 25% in Eastern MA, 42% in
+                    Central MA and 50% in Western MA. DC fast charging is
+                    scarce everywhere: 55% to 73% of ZIP areas in every
+                    region have none.
+                </p>
+                <p>
+                    Where a Level 2 charger does exist, ports per resident
+                    are not lower outside Boston (a median of 1.76 per
+                    1,000 residents in Western MA versus 1.45 in Greater
+                    Boston). The gap is mostly whether a ZIP area has any
+                    charger at all.
+                </p>
+            </div>
 
         </div>
 
@@ -408,18 +556,22 @@
 
             <div class="frame-wrap">
                     <iframe
-                    src="visualizations/visualization5.html"
+                    src="../visualization5.html"
                     title="Lorenz curves of public EV charging distribution"
                     class="visualization-frame"
                     loading="lazy"
-                    style="height: 650px;">
+                    style="height: 700px;">
                 </iframe>
                 </div>
 
             <p class="chart-instruction">
-                Compare each charging category with the diagonal
-                line representing perfect equality. Curves farther
-                from this line indicate greater inequality.
+                <strong>How to read this chart:</strong> ZIP areas are sorted
+                from fewest to most ports per 1,000 residents. The x-axis is
+                the cumulative share of residents and the y-axis is the
+                cumulative share of charging ports. The dashed diagonal is
+                perfect equality. The farther a curve bows below it, the
+                more concentrated those chargers are. The Gini coefficient
+                sums this up from 0 (perfectly even) to 1 (all in one place).
             </p>
 
         </div>
@@ -517,9 +669,10 @@
                 </div>
                 <div class="finding">
                     <span class="finding-number">02</span>
-                    <p>Public charging is not evenly distributed across
-                        Massachusetts, and access varies by community
-                        income and region.</p>
+                    <p>Region shapes access more than income. Half of
+                        Western MA ZIP areas have no Level 2 charger,
+                        compared with 11% in Greater Boston, while income
+                        has only a weak link to access (correlation 0.15).</p>
                 </div>
                 <div class="finding">
                     <span class="finding-number">03</span>
@@ -539,26 +692,96 @@
 
         <section id="sources" class="section visualization-section">
 
-            <span class="eyebrow">08 / SOURCES</span>
+            <span class="eyebrow">08 / DATA &amp; METHODS</span>
 
             <h2 class="intro-heading">Data &amp; methods.</h2>
 
-            <div class="intro-text">
-                <p>
-                    Charging station locations and port counts come from the
-                    Alternative Fuels Data Center station dataset. We kept
-                    public, operational stations in Massachusetts with at
-                    least one Level 2 or DC fast charging port. Data runs
-                    through October 12, 2026.
-                </p>
-                <p>
-                    Inequality is measured with Lorenz curves and Gini
-                    coefficients relative to residential population.
-                    Visualizations were built with D3 and Vega-Lite.
-                </p>
-            </div>
+            <div class="sources-grid">
 
-            <!-- TODO: add citations for the income and population data used in Figures 3-5 -->
+                <div>
+                    <h3>Data sources</h3>
+                    <ul class="source-list">
+                        <li>
+                            <strong>Charging stations:</strong> U.S. Department
+                            of Energy,
+                            <a href="https://afdc.energy.gov/data_download"
+                            target="_blank" rel="noopener">Alternative Fuels
+                            Data Center station data</a>. Public, open stations
+                            in Massachusetts, downloaded October 12, 2026
+                            (Figures 01&ndash;05).
+                        </li>
+                        <li>
+                            <strong>Household income:</strong> U.S. Census
+                            Bureau, American Community Survey 2020&ndash;2024
+                            5-year estimates, table
+                            <a href="https://data.census.gov/table/ACSDT5Y2024.B19013"
+                            target="_blank" rel="noopener">B19013, Median
+                            Household Income</a>, by ZIP Code Tabulation Area
+                            (Figure 03).
+                        </li>
+                        <li>
+                            <strong>Population:</strong> U.S. Census Bureau,
+                            American Community Survey 2020&ndash;2024 5-year
+                            estimates, table
+                            <a href="https://data.census.gov/table/ACSDT5Y2024.B01001"
+                            target="_blank" rel="noopener">B01001, Sex by
+                            Age</a> (total population), by ZIP Code Tabulation
+                            Area (Figures 02&ndash;05).
+                        </li>
+                        <li>
+                            <strong>Boundaries:</strong> U.S. Census Bureau
+                            <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2020.html"
+                            target="_blank" rel="noopener">2020 cartographic
+                            boundary files</a> for ZIP Code Tabulation Areas
+                            (Figure 03), and Census-based county outlines from
+                            <a href="https://github.com/topojson/us-atlas"
+                            target="_blank" rel="noopener">us-atlas</a>
+                            (Figure 02).
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Methods</h3>
+                    <ul class="source-list">
+                        <li>
+                            <strong>Ports:</strong> Level 2 and DC fast ports
+                            only. Level 1 is excluded (see the data note at the
+                            top). Ports are matched to ZIP areas using each
+                            station's ZIP code.
+                        </li>
+                        <li>
+                            <strong>Ports per 1,000 residents:</strong> a ZIP
+                            area's ports divided by its population, times 1,000.
+                            ZIP areas with very few residents can show inflated
+                            values, so we leave out the 45 ZIP areas
+                            with fewer than 500 residents. That leaves 495 ZIP
+                            areas in Figures 03&ndash;05.
+                        </li>
+                        <li>
+                            <strong>Regions</strong> (Figures 03&ndash;04) are
+                            approximate, not official boundaries. Each ZIP area
+                            is assigned by a point inside it. Greater Boston is
+                            a rectangle around the metro area (latitude 42.15 to
+                            42.60, longitude &minus;71.35 to &minus;70.75).
+                            Everything else is split by longitude: Western MA
+                            is west of &minus;72.5, Central MA is from
+                            &minus;72.5 to &minus;71.5, and Eastern MA is the
+                            rest.
+                        </li>
+                        <li>
+                            <strong>Inequality</strong> (Figure 05) is measured
+                            with Lorenz curves and Gini coefficients, relative
+                            to residential population.
+                        </li>
+                        <li>
+                            Charts were built with Vega-Lite (Altair in Python)
+                            and the hero map with D3.
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
 
         </section>
 

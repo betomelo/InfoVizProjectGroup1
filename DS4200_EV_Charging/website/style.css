@@ -677,3 +677,55 @@ footer {
 .key-takeaway p + p {
     margin-top: 14px;
 }
+
+.method-box.explainer {
+    margin-top: 30px;
+}
+
+.chart-interpretation {
+    max-width: 850px;
+    margin-top: 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #46534c;
+}
+
+/* DATA & METHODS */
+
+.sources-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.sources-grid h3 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    color: var(--forest);
+    margin-bottom: 16px;
+}
+
+.source-list {
+    list-style: none;
+    padding: 0;
+}
+
+.source-list li {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #46534c;
+    padding: 12px 0;
+    border-top: 1px solid #dce3da;
+}
+
+.source-list a {
+    color: var(--emerald);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .sources-grid {
+        grid-template-columns: 1fr;
+    }
+}

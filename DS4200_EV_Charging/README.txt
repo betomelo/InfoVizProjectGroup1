@@ -6,4 +6,4 @@ TO RE-RUN: Open Visualization3and4.ipynb in JupyterLab. Keep all included CSV an
 
 The original nationwide Census shapefile was reduced to the ZIP areas in the supplied income Census file to make sharing easier; its original base filename is preserved so notebook paths still work.
 
-If an HTML chart is embedded on the team website, use an iframe referencing the corresponding HTML file.
+WEBSITE: website/index.html embeds visualization1.html to visualization5.html directly from this folder (no copies). To update a chart on the website, re-run its notebook (Viz1_and_Viz2.ipynb, Visualization3and4.ipynb or Visualization_5.ipynb) so it overwrites the HTML file here, then commit and push. To preview locally, run "python3 -m http.server" from the repository root and open http://localhost:8000/DS4200_EV_Charging/website/index.html.
