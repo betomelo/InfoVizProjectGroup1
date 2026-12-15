@@ -308,8 +308,9 @@
                 </div>
 
             <p class="chart-instruction">
-                Explore household income and charging accessibility
-                across Massachusetts ZIP code areas.
+                Use the charger-type dropdown to switch between all ports,
+                Level 2 and DC fast. Drag a box on the scatter plot to
+                highlight those ZIP areas on the map.
             </p>
 
         </div>
@@ -355,13 +356,14 @@
                     title="Charging accessibility by income and region"
                     class="visualization-frame"
                     loading="lazy"
-                    style="height: 600px;">
+                    style="height: 650px;">
                 </iframe>
                 </div>
 
             <p class="chart-instruction">
-                Use the dropdown menu to compare charging access
-                by income quartile or Massachusetts region.
+                Click a charger type in the legend to focus on it. Chart A
+                shows the share of ZIP areas with no charger; Chart B shows
+                ports per 1,000 residents where chargers exist.
             </p>
 
         </div>
@@ -422,10 +424,45 @@
 
         </div>
 
+        <div class="method-box">
+
+            <span class="eyebrow">HOW THE GINI COEFFICIENT IS CALCULATED</span>
+
+            <p>
+                The <a href="https://en.wikipedia.org/wiki/Gini_coefficient"
+                target="_blank" rel="noopener">Gini coefficient</a> summarizes
+                a Lorenz curve as one number from 0 to 1. A value of
+                <strong>0</strong> means charging ports are spread in exact
+                proportion to population (the diagonal line). A value of
+                <strong>1</strong> means every port sits in a single ZIP code.
+            </p>
+
+            <div class="formula">
+                G = 1 &minus; 2 &int;<sub>0</sub><sup>1</sup> L(x) dx
+                &nbsp;&asymp;&nbsp;
+                1 &minus; &Sigma;<sub>k</sub> (X<sub>k</sub> &minus; X<sub>k&minus;1</sub>)(Y<sub>k</sub> + Y<sub>k&minus;1</sub>)
+            </div>
+
+            <ol>
+                <li>Sort Massachusetts ZIP codes from fewest to most
+                    charging ports per 1,000 residents.</li>
+                <li>For each ZIP code, compute the cumulative share of
+                    population (X<sub>k</sub>) and the cumulative share of
+                    ports (Y<sub>k</sub>). These points form the Lorenz
+                    curve L(x).</li>
+                <li>Measure the area under the curve with the trapezoidal
+                    rule. The Gini coefficient is 1 minus twice that area,
+                    so it is the gap between the curve and the equality
+                    line, scaled to run from 0 to 1.</li>
+            </ol>
+
+        </div>
+
         <div class="key-takeaway">
 
             <div class="takeaway-stat">
                 0.700
+                <span class="takeaway-compare">vs. 0.581 vs. 0.532</span>
             </div>
 
             <div>
@@ -433,11 +470,22 @@
 
                 <p>
                     DC fast charging has a Gini coefficient of
-                    0.700, compared with 0.581 for Level 2 charging
-                    and 0.532 for all ports. This indicates that
-                    DC fast charging is more geographically
-                    concentrated relative to the residential
-                    population.
+                    <strong>0.700</strong>, compared with
+                    <strong>0.581</strong> for Level 2 charging and
+                    <strong>0.532</strong> for all ports. DC fast
+                    charging's Gini is about 0.12 higher than Level 2's
+                    (roughly 20% higher) and about 0.17 higher than all
+                    ports combined (roughly 32% higher).
+                </p>
+                <p>
+                    On the chart, the DC fast curve bows farthest from the
+                    diagonal. About <strong>43%</strong> of Massachusetts
+                    residents live in ZIP codes with no DC fast ports,
+                    compared with about 11% for Level 2. Half of all DC
+                    fast ports serve the ZIP codes that hold just
+                    <strong>11%</strong> of the population. Level 2
+                    charging is also unequal, but it reaches more
+                    communities, so it pulls the overall Gini down to 0.532.
                 </p>
             </div>
 

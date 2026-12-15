@@ -614,3 +614,66 @@ footer {
 .frame-wrap .visualization-frame {
     transform-origin: top left;
 }
+
+/* GINI METHOD BOX */
+
+.method-box {
+    margin-top: 35px;
+    padding: 30px 35px;
+    background: white;
+    border: 1px solid #dce3da;
+    border-left: 4px solid var(--emerald);
+    border-radius: 12px;
+    max-width: 900px;
+}
+
+.method-box .eyebrow {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.method-box p,
+.method-box li {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #46534c;
+}
+
+.method-box a {
+    color: var(--emerald);
+    text-decoration: underline;
+}
+
+.method-box ol {
+    margin: 10px 0 0 20px;
+}
+
+.method-box li {
+    margin-bottom: 6px;
+}
+
+.formula {
+    margin: 20px 0;
+    padding: 16px 20px;
+    background: var(--cream);
+    border-radius: 8px;
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--forest);
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.takeaway-compare {
+    display: block;
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: #68746e;
+}
+
+.key-takeaway p + p {
+    margin-top: 14px;
+}
